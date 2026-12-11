@@ -13,6 +13,9 @@ python3 -m http.server 8000
 ## Deployment
 
 The site is designed for GitHub Pages from the repository root (`main` branch).
+For first-time setup, open **Settings → Pages** and select **GitHub Actions** as
+the build and deployment source. Then run the **Deploy website to GitHub Pages**
+workflow from the Actions tab. Later pushes to `main` deploy automatically.
 The enquiry form opens WhatsApp with a prefilled message; it does not send or
 store form data on a server.
 
